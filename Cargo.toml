@@ -1,0 +1,12 @@
+[package]
+name = "lodepng-safe-rust"
+version = "0.1.0"
+edition = "2021"
+authors = ["CobolIQ / DecodeIQ Authors <https://coboliq.com>"]
+description = "A 100% Safe Rust drop-in port of LodePNG with zero dependencies and zero unsafe."
+license = "Zlib"
+repository = "https://github.com/coboliqcom/lodepng-safe-rust"
+keywords = ["png", "lodepng", "image", "safe-rust", "zero-unsafe"]
+categories = ["graphics", "parser-implementations"]
+
+[dependencies]
